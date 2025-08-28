@@ -4,8 +4,7 @@ In order to run these scripts from the terminal, you'll need to clone the reposi
 
 You can execute the scripts by providing the filename and the number of identifiers desired:
 
-```
-bash
+```bash
 python3 PROGRAM_NAME.py SOME_FILE_NAME.csv NUMBER_OF_IDENTIFIERS
 ```
 
