@@ -1,6 +1,6 @@
 # Mock ID Generators
 
-In order to run these scripts from the terminal, you'll need to clone the repository or download the files. You'll also need to make sure that you have Python 3 installed. To check which version of python you have installed, type in `python --version` or `python3 --version` into the terminal. If you don't have Python3 installed, install Python 3 using Homebrew or from [https://www.python.org/downloads](www.python.org/downloads). 
+In order to run these scripts from the terminal, you'll need to clone the repository or download the files. You'll also need to make sure that you have Python 3 installed. To check which version of python you have installed, type in `python --version` or `python3 --version` into the terminal. If you don't have Python 3 installed, install Python 3 using Homebrew or from [https://www.python.org/downloads](www.python.org/downloads). 
 
 You can execute the scripts by providing the filename and the number of identifiers desired:
 
