@@ -8,7 +8,7 @@ You can execute the scripts by providing the filename and the number of identifi
 python3 PROGRAM_NAME.py SOME_FILE_NAME.csv NUMBER_OF_IDENTIFIERS
 ```
 
-For example, if I want to generate 1000 fake maids, you'll run the following command `python3 maid-generator.py test-file.csv 1000`. The output of this command will be a CSV containing 1000 uuids (fake maids) in a single column.
+For example, if you want to generate 1000 fake maids, you'll run the following command `python3 maid-generator.py test-file.csv 1000`. The output of this command will be a CSV containing 1000 uuids (fake maids) in a single column.
 
 Another example, if you want to generate 10,000 IP address, you can use the following command `python3 ip-generator.py test-file.csv 10000`. The output of this command will be a CSV containing 10,000 IP Addresses in a single column.
 
